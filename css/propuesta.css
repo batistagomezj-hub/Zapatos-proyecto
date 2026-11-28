@@ -1,0 +1,198 @@
+.propuesta-cabecera {
+  text-align: center;
+  max-width: 760px;
+  margin: 0 auto 3.5rem;
+}
+
+.etiqueta-seccion {
+  color: var(--accent);
+  font-weight: 700;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  display: block;
+  margin-bottom: 0.4rem;
+}
+
+.titulo-pagina {
+  font-size: clamp(2rem, 3.8vw, 2.8rem);
+  font-weight: 800;
+  line-height: 1.18;
+  margin-bottom: 1rem;
+}
+
+.subtitulo-pagina {
+  color: var(--text-muted);
+  font-size: 1.05rem;
+}
+
+/* Cuadrícula de 4 Pilares */
+.pilares-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 4.5rem;
+}
+
+.pilar-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: 18px;
+  padding: 2rem;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.pilar-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-lg);
+}
+
+.pilar-numero {
+  display: inline-block;
+  background-color: rgba(255, 77, 0, 0.12);
+  color: var(--accent);
+  font-weight: 800;
+  font-size: 0.85rem;
+  padding: 0.35rem 0.75rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+.pilar-card h3 {
+  font-size: 1.2rem;
+  font-weight: 800;
+  margin-bottom: 0.6rem;
+}
+
+.pilar-card p {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+/* Tabla Comparativa */
+.seccion-comparativa {
+  margin-bottom: 4.5rem;
+}
+
+.seccion-comparativa h2,
+.seccion-modalidades h2 {
+  font-size: 1.85rem;
+  font-weight: 800;
+  margin-bottom: 1.5rem;
+}
+
+.tabla-contenedor {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: 18px;
+  overflow-x: auto;
+  box-shadow: var(--shadow-sm);
+}
+
+.tabla-comparativa {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  min-width: 600px;
+}
+
+.tabla-comparativa th,
+.tabla-comparativa td {
+  padding: 1.15rem 1.5rem;
+  border-bottom: 1px solid var(--border-color);
+  font-size: 0.95rem;
+}
+
+.tabla-comparativa th {
+  background-color: var(--bg-subtle);
+  font-weight: 800;
+  font-size: 0.88rem;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+}
+
+.tabla-comparativa tr:last-child td {
+  border-bottom: none;
+}
+
+.columna-vertice {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+/* Modalidades de Atención */
+.planes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.plan-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: 20px;
+  padding: 2.25rem;
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--shadow-sm);
+}
+
+.plan-destacado {
+  border: 2px solid var(--accent);
+  box-shadow: var(--shadow-lg);
+}
+
+.plan-etiqueta {
+  align-self: flex-start;
+  background-color: var(--bg-subtle);
+  color: var(--text-main);
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  margin-bottom: 1rem;
+}
+
+.plan-destacado .plan-etiqueta {
+  background-color: var(--accent);
+  color: #ffffff;
+}
+
+.plan-card h3 {
+  font-size: 1.45rem;
+  font-weight: 800;
+  margin-bottom: 0.6rem;
+}
+
+.plan-desc {
+  color: var(--text-muted);
+  margin-bottom: 1.5rem;
+  font-size: 0.95rem;
+}
+
+.plan-beneficios {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 2rem;
+  flex: 1;
+}
+
+.plan-beneficios li {
+  font-size: 0.94rem;
+  font-weight: 600;
+  padding-left: 1.4rem;
+  position: relative;
+}
+
+.plan-beneficios li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+  font-weight: 800;
+}
