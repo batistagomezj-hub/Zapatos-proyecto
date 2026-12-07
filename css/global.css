@@ -6,6 +6,7 @@
   padding: 0;
 }
 
+/* === [1] INICIO: VARIABLES Y MODO OSCURO === */
 :root {
   --bg-body: #f8fafc;
   --bg-surface: #ffffff;
@@ -34,6 +35,8 @@ body.dark-mode {
   --shadow-lg: 0 20px 40px rgba(0, 0, 0, 0.55);
 }
 
+/* === [1] FIN: VARIABLES Y MODO OSCURO === */
+
 html {
   scroll-behavior: smooth;
 }
@@ -49,6 +52,7 @@ body {
   transition: background-color 0.3s ease, color 0.3s ease;
 }
 
+/* === [2] INICIO: HEADER Y BOTÓN TEMA === */
 .header-principal {
   position: sticky;
   top: 0;
@@ -126,7 +130,9 @@ body {
 .btn-tema:hover {
   transform: scale(1.04);
 }
+/* === [2] FIN: HEADER Y BOTÓN TEMA === */
 
+/* === [3] INICIO: MAIN Y BOTONES === */
 main {
   flex: 1;
   width: 100%;
@@ -172,6 +178,9 @@ main {
   transform: translateY(-2px);
 }
 
+/* === [3] FIN: MAIN Y BOTONES === */
+
+/* === [4] INICIO: FOOTER === */
 .footer-principal {
   background-color: #090d16;
   color: #f8fafc;
@@ -200,3 +209,4 @@ main {
   color: #64748b;
   font-size: 0.85rem;
 }
+/* === [4] FIN: FOOTER === */

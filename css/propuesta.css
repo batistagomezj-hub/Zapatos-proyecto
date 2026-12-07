@@ -1,3 +1,4 @@
+/* === [1] INICIO: CABECERA PROPUESTA === */
 .propuesta-cabecera {
   text-align: center;
   max-width: 760px;
@@ -25,7 +26,9 @@
   color: var(--text-muted);
   font-size: 1.05rem;
 }
+/* === [1] FIN: CABECERA PROPUESTA === */
 
+/* === [2] INICIO: 4 PILARES === */
 /* Cuadrícula de 4 Pilares */
 .pilares-grid {
   display: grid;
@@ -69,7 +72,9 @@
   color: var(--text-muted);
   font-size: 0.95rem;
 }
+/* === [2] FIN: 4 PILARES === */
 
+/* === [3] INICIO: TABLA COMPARATIVA === */
 /* Tabla Comparativa */
 .seccion-comparativa {
   margin-bottom: 4.5rem;
@@ -120,7 +125,9 @@
   color: var(--accent);
   font-weight: 700;
 }
+/* === [3] FIN: TABLA COMPARATIVA === */
 
+/* === [4] INICIO: MODALIDADES Y PLANES === */
 /* Modalidades de Atención */
 .planes-grid {
   display: grid;
@@ -196,3 +203,4 @@
   color: var(--accent);
   font-weight: 800;
 }
+/* === [4] FIN: MODALIDADES Y PLANES === */

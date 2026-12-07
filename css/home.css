@@ -1,3 +1,4 @@
+/* [1]inicio portada */
 .hero-banner {
   background: radial-gradient(circle at top right, #1e293b 0%, #090d16 70%);
   color: #ffffff;
@@ -91,7 +92,9 @@
 .hero-visual:hover img {
   transform: rotate(-2deg) scale(1.03);
 }
+/*[1] fin */
 
+/* [2] inicio perfil corporativo */
 .seccion-bloque {
   margin-bottom: 5rem;
 }
@@ -168,7 +171,9 @@
   background-color: var(--accent);
   color: #ffffff;
 }
+/* [2]fin */
 
+/* [3]linia de tiempo */
 .timeline {
   position: relative;
   padding-left: 2.2rem;
@@ -224,7 +229,9 @@
   color: var(--text-muted);
   font-size: 0.96rem;
 }
+/* [3]fin */
 
+/* [4]Carrusel testimonios */
 .carrusel-contenedor {
   background-color: var(--bg-surface);
   border: 1px solid var(--border-color);
@@ -349,7 +356,9 @@
   background-color: var(--accent);
   transform: scale(1.25);
 }
+/* [4]fin */
 
+/* [5]formulario de contacto*/
 .contacto-layout {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -442,3 +451,4 @@
 .oculto {
   display: none;
 }
+/* [5]fin*/

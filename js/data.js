@@ -1,3 +1,4 @@
+// [1] INICIO: GENERADOR DE IMÁGENES VECTORIALES (SVG EN TEXTO)
 function generarImagenZapato(codigo, color1, color2) {
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260">
       <defs>
@@ -15,10 +16,12 @@ function generarImagenZapato(codigo, color1, color2) {
     </svg>`;
   return "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
 }
-
+// [1] FIN: GENERADOR DE IMÁGENES VECTORIALES
 // 20 objetos con 8 atributos cada uno:
 // 5 visibles en tarjeta: imagen, categoria, nombre, marca, precio
 // 3 adicionales en Sidebar: tallas, material, descripcion
+
+// [2] INICIO: BASE DE DATOS EN MEMORIA (20 ZAPATOS × 8 ATRIBUTOS)
 const zapatos = [
   {
     imagen: generarImagenZapato("VX-01", "#ff4d00", "#ff8533"),
@@ -242,3 +245,4 @@ const zapatos = [
       "Estilo robusto contemporáneo con ajuste rápido mediante cierre lateral.",
   },
 ];
+// [2] FIN: BASE DE DATOS EN MEMORIA

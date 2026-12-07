@@ -1,4 +1,4 @@
-// 1. MODO OSCURO / CLARO
+// [1] INICIO: MODO OSCURO / CLARO PERSISTENTE (localStorage)
 const btnTema = document.getElementById("btn-tema");
 
 if (localStorage.getItem("tema") === "oscuro") {
@@ -14,8 +14,9 @@ if (btnTema) {
     localStorage.setItem("tema", esOscuro ? "oscuro" : "claro");
   });
 }
+// [1] FIN: MODO OSCURO / CLARO
 
-// 2. ESTADO DE PAGINACIÓN Y FILTROS
+// [2] INICIO: VARIABLES DE ESTADO, REFERENCIAS DOM Y FORMATO DE PRECIO
 let zapatosFiltrados = [...zapatos];
 let paginaActual = 1;
 const elementosPorPagina = 10;
@@ -37,8 +38,9 @@ const contenidoDetalle = document.getElementById("contenido-detalle");
 function formatearPrecio(valor) {
   return "$" + valor.toLocaleString("es-CO") + " COP";
 }
+// [2] FIN: VARIABLES DE ESTADO Y REFERENCIAS DOM
 
-// 3. PROCESO ASÍNCRONO CON PROMESA
+// [3] INICIO: SIMULACIÓN ASÍNCRONA CON PROMESA (250 ms)
 function cargarCatalogoConPromesa(lista) {
   estadoCatalogo.textContent = "Consultando inventario...";
   gridZapatos.innerHTML = "";
@@ -49,8 +51,9 @@ function cargarCatalogoConPromesa(lista) {
     }, 250);
   });
 }
+// [3] FIN: SIMULACIÓN ASÍNCRONA CON PROMESA
 
-// 4. RENDERIZAR TARJETAS (10 POR PÁGINA, 5 ATRIBUTOS VISIBLES)
+// [4] INICIO: RENDERIZADO DE TARJETAS (.slice DE 10 EN 10 Y 5 ATRIBUTOS)
 function renderizarZapatos(lista) {
   gridZapatos.innerHTML = "";
 
@@ -90,8 +93,9 @@ function renderizarZapatos(lista) {
 
   renderizarPaginacion(lista.length);
 }
+// [4] FIN: RENDERIZADO DE TARJETAS
 
-// 5. PAGINACIÓN FUNCIONAL
+// [5] INICIO: BOTONES DE PAGINACIÓN DINÁMICA (Math.ceil)
 function renderizarPaginacion(totalElementos) {
   contenedorPaginacion.innerHTML = "";
   const totalPaginas = Math.ceil(totalElementos / elementosPorPagina);
@@ -133,8 +137,9 @@ function renderizarPaginacion(totalElementos) {
   });
   contenedorPaginacion.appendChild(btnSiguiente);
 }
+// [5] FIN: BOTONES DE PAGINACIÓN DINÁMICA
 
-// 6. FILTROS INDEPENDIENTES Y COMBINABLES
+// [6] INICIO: FILTROS COMBINADOS (.filter CON &&) Y REINICIO
 function aplicarFiltros() {
   const categoriaSeleccionada = selectCategoria.value;
   const textoBuscado = inputBusqueda.value.trim().toLowerCase();
@@ -164,7 +169,9 @@ function limpiarFiltros() {
   iniciarCarga(zapatosFiltrados);
 }
 
-// 7. SIDEBAR DE DETALLE (8 ATRIBUTOS COMPLETOS)
+// [6] FIN: FILTROS COMBINADOS Y REINICIO
+
+// [7] INICIO: SIDEBAR DE DETALLE (8 ATRIBUTOS) Y EVENTOS DE ARRANQUE
 function abrirSidebar(zapato) {
   contenidoDetalle.innerHTML = `
     <img src="${zapato.imagen}" alt="${zapato.nombre}" />
@@ -225,3 +232,4 @@ function iniciarCarga(lista) {
 }
 
 iniciarCarga(zapatosFiltrados);
+// [7] FIN: SIDEBAR DE DETALLE Y ARRANQUE

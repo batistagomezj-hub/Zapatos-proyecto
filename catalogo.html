@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="css/catalogo.css" />
   </head>
   <body>
+    <!-- 1  INICIO: HEADER Y MODO OSCURO-->
     <header class="header-principal">
       <a href="index.html" class="logo">VÉRTICE<span>.</span></a>
       <div class="nav-acciones">
@@ -27,8 +28,10 @@
         </button>
       </div>
     </header>
+    <!--1 fin-->
 
     <main>
+      <!--2 CABECERA DEL CATÁLOGO-->
       <div class="catalogo-cabecera">
         <span class="etiqueta-seccion"
           >Colección Completa (20 Referencias)</span
@@ -36,6 +39,7 @@
         <h1 class="titulo-pagina">Catálogo Técnico de Calzado</h1>
       </div>
 
+      <!--[3] INICIO: PANEL DE FILTROS Y ESTADO -->
       <section class="filtros-panel">
         <div class="filtro-campo">
           <label for="filtro-categoria">Filtrar por Categoría (Selector)</label>
@@ -66,20 +70,27 @@
           </button>
         </div>
       </section>
+      <!-- 2fin -->
 
       <div class="barra-estado">
         <p id="estado-catalogo">Cargando catálogo...</p>
+        <!--[3] FIN: PANEL DE FILTROS Y ESTADO -->
       </div>
 
+      <!-- ================== [4] INICIO: GRILLA VACÍA (LA LLENA JS) ============= -->
       <section id="grid-zapatos" class="grid-zapatos"></section>
+      <!-- ================== [4] FIN: GRILLA VACÍA ============================== -->
 
+      <!-- ================== [5] INICIO: PAGINACIÓN VACÍA (LA LLENA JS) ========= -->
       <nav
         id="paginacion"
         class="paginacion-contenedor"
         aria-label="Paginación de productos"
       ></nav>
+      <!-- ================== [5] FIN: PAGINACIÓN VACÍA ========================== -->
     </main>
 
+    <!-- ==================== [6] INICIO: OVERLAY Y SIDEBAR DE DETALLE ============= -->
     <div id="overlay-sidebar" class="overlay oculto"></div>
 
     <aside id="sidebar-detalle" class="sidebar-detalle" aria-hidden="true">
@@ -99,7 +110,9 @@
       </div>
       <div id="contenido-detalle" class="sidebar-body"></div>
     </aside>
+    <!-- ==================== [6] FIN: OVERLAY Y SIDEBAR DE DETALLE ================ -->
 
+    <!-- ==================== [7] INICIO: FOOTER Y CONEXIÓN DE SCRIPTS ============= -->
     <footer class="footer-principal">
       <div class="footer-contenido">
         <div class="footer-marca">
@@ -114,5 +127,6 @@
 
     <script src="js/data.js"></script>
     <script src="js/catalogo.js"></script>
+    <!-- ==================== [7] FIN: FOOTER Y CONEXIÓN DE SCRIPTS ================ -->
   </body>
 </html>
